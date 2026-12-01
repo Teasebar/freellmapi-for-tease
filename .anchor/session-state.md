@@ -1,23 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-01 15:12:34_  ·  branch: `claude/epic-brahmagupta-o85elw`
+_Updated: 2026-12-01 15:16:11_  ·  branch: `claude/epic-brahmagupta-o85elw`
 
 ## Uncommitted changes
 ```
  M .anchor/session-state.md
-?? .claude/CLAUDE.md
-?? .claude/settings.json
-?? .claudeignore
 ```
 
 Diff stat:
 ```
- .anchor/session-state.md | 21 +--------------------
- 1 file changed, 1 insertion(+), 20 deletions(-)
+ .anchor/session-state.md | 24 +-----------------------
+ 1 file changed, 1 insertion(+), 23 deletions(-)
 ```
 
 ## Recent commits
 ```
+afcc9c7 chore: add Claude read-ignore settings
 d679bb3 chore: update anchor session state
 12d1f98 chore: add anchor session state
 ae565be docs(readme): credit ignamiranda and MoriDanWork (#1726)
@@ -25,7 +23,6 @@ ae565be docs(readme): credit ignamiranda and MoriDanWork (#1726)
 775936a fix: bound the desktop update check and stop inconclusive search probes benching keys (#1719)
 ce3752e fix(providers): send x-opencode-session on chat requests to opencode.ai endpoints (#1704)
 26a50fc feat: KiosAPI chat, Plugsky images and BlockRun decisions (#1723)
-22b7ec7 feat: add Kenari free routes and Mistral transcription (#1703)
 ```
 
 ## Resume
