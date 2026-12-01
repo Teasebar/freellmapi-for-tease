@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-01 15:56:33_  ·  branch: `claude/epic-brahmagupta-o85elw`
+_Updated: 2026-12-01 15:59:37_  ·  branch: `claude/epic-brahmagupta-o85elw`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+65597b3 chore: update anchor session state
 22408b4 chore: update anchor session state
 e8a842b chore: update anchor session state
 d97b542 chore: update anchor session state
@@ -22,7 +23,6 @@ a60dd33 chore: update anchor session state
 c57d7d9 chore: update anchor session state
 21c59bd chore: update anchor session state
 7588415 chore: update anchor session state
-afcc9c7 chore: add Claude read-ignore settings
 ```
 
 ## Resume
