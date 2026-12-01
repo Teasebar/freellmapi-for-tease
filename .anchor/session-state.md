@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-01 15:30:39_  ·  branch: `claude/epic-brahmagupta-o85elw`
+_Updated: 2026-12-01 15:48:42_  ·  branch: `claude/epic-brahmagupta-o85elw`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+a60dd33 chore: update anchor session state
 c57d7d9 chore: update anchor session state
 21c59bd chore: update anchor session state
 7588415 chore: update anchor session state
@@ -22,7 +23,6 @@ afcc9c7 chore: add Claude read-ignore settings
 d679bb3 chore: update anchor session state
 12d1f98 chore: add anchor session state
 ae565be docs(readme): credit ignamiranda and MoriDanWork (#1726)
-0cb41e8 fix(routing): stop advertising and re-shipping oversized context windows (#1717) (#1724)
 ```
 
 ## Resume
